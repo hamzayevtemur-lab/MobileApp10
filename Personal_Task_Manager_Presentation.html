@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Personal Task & Goal Management System - Presentation</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #F5F7FA;
+            color: #212121;
+            margin: 0;
+            padding: 40px;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: #ffffff;
+            padding: 40px;
+            border-radius: 16px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+        }
+        h1 {
+            color: #1A237E;
+            text-align: center;
+            margin-bottom: 5px;
+        }
+        .subtitle {
+            text-align: center;
+            color: #5C6BC0;
+            font-size: 1.1em;
+            margin-bottom: 30px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        th, td {
+            padding: 12px;
+            border: 1px solid #E0E0E0;
+            text-align: left;
+        }
+        th {
+            background-color: #3F51B5;
+            color: white;
+        }
+        tr:nth-child(even) {
+            background-color: #F5F7FA;
+        }
+        .slide-card {
+            background: #FAFAFA;
+            border-left: 5px solid #3F51B5;
+            padding: 16px 20px;
+            margin: 16px 0;
+            border-radius: 4px;
+        }
+        .slide-title {
+            font-weight: bold;
+            font-size: 1.2em;
+            color: #1A237E;
+            margin-bottom: 8px;
+        }
+        ul {
+            margin: 5px 0 0 20px;
+            padding: 0;
+        }
+        li {
+            margin-bottom: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Personal Task & Goal Management System</h1>
+        <div class="subtitle">Android Final Project Presentation & Specification Document</div>
+
+        <h2>Project Overview</h2>
+        <p>This project is a complete native Android application built using Java and SQLite, meeting all 6 required course criteria including authentication, personal center, database CRUD, navigation, AlertDialogs, and Toast notifications.</p>
+
+        <h2>Functional Requirements Table</h2>
+        <table>
+            <tr>
+                <th>Req #</th>
+                <th>Requirement</th>
+                <th>Android Implementation</th>
+            </tr>
+            <tr><td>Req 1</td><td>Login Page & Redirection</td><td>LoginActivity credentials verification against SQLite database; session persistence via SessionManager; redirects to MainActivity displaying username.</td></tr><tr><td>Req 2</td><td>Personal Center</td><td>PersonalCenterFragment displaying user avatar, username, full name, email, phone, and bio with custom edit dialogs.</td></tr><tr><td>Req 3</td><td>CRUD & Data Storage</td><td>DatabaseHelper (SQLite) managing users and records tables with real-time search and filter capabilities.</td></tr><tr><td>Req 4</td><td>Page Navigation</td><td>BottomNavigationView switching between HomeFragment and PersonalCenterFragment + complete back-stack support.</td></tr><tr><td>Req 5</td><td>AlertDialog & Toast</td><td>AlertDialog used for Delete confirmation, Logout confirmation, and Edit dialogs; Toast for action notifications.</td></tr><tr><td>Req 6</td><td>Extended Features</td><td>Dynamic task statistics counters (Total & Completed Tasks), account registration, and password change features.</td></tr>
+        </table>
+
+        <h2>Presentation Slide Deck</h2>
+        <div class="slide-card"><div class="slide-title">Slide 1: Title & Introduction</div><ul><li>Topic: Personal Task & Goal Management System</li><li>Presenter: Final Project Student</li><li>Technology: Android Java, SQLite, Material 3, SharedPreferences</li><li>Target Audience: Mobile App Development Course Evaluation</li></ul></div><div class="slide-card"><div class="slide-title">Slide 2: Background & Problem Statement</div><ul><li>Problem: Students and professionals often struggle with organized task tracking.</li><li>Solution: A lightweight, offline-first native Android application.</li><li>Key Deliverables: Authentication, Personal Profile, SQLite Storage, Dynamic Search, Interaction Modals.</li></ul></div><div class="slide-card"><div class="slide-title">Slide 3: System Architecture</div><ul><li>Architecture Pattern: MVC / Layered Architecture</li><li>UI Layer: Activities (Login, Register, Main, AddEdit) and Fragments (Home, PersonalCenter)</li><li>Data Layer: SQLiteOpenHelper (DatabaseHelper) and SharedPreferences (SessionManager)</li></ul></div><div class="slide-card"><div class="slide-title">Slide 4: User Authentication & Registration</div><ul><li>Pre-seeded Admin User: username: admin / password: 123456</li><li>RegisterActivity: Registers new user accounts with SQLite validation.</li><li>SessionManager: Auto-logs in existing users and finishes Login Activity upon success.</li></ul></div><div class="slide-card"><div class="slide-title">Slide 5: Main Dashboard & Navigation</div><ul><li>BottomNavigationView: Seamless tab switching.</li><li>HomeFragment: Displays top search bar, stats cards, task list, and Floating Action Button.</li><li>ActionBar Integration: Displays system title with logged-in username.</li></ul></div><div class="slide-card"><div class="slide-title">Slide 6: Task CRUD Operations</div><ul><li>Create: AddEditRecordActivity creates new tasks with category & status selection.</li><li>Read & Search: Real-time query search bar with TextWatcher filtering.</li><li>Update: Pre-filled form allowing title, tag, detail, and status updates.</li><li>Delete: Action button with confirmation AlertDialog.</li></ul></div><div class="slide-card"><div class="slide-title">Slide 7: Personal Center & User Settings</div><ul><li>Profile Overview: Displays avatar, username, contact info, and bio.</li><li>Edit Profile: Custom Dialog allowing real-time edits to name, email, phone, bio.</li><li>Change Password: Custom Dialog verifying current password before update.</li><li>Logout: Action with AlertDialog confirmation.</li></ul></div><div class="slide-card"><div class="slide-title">Slide 8: UI Interaction & Feedback</div><ul><li>AlertDialog: Used for Delete confirm, Logout confirm, Profile edit, Password change.</li><li>Toast Notifications: Instant feedback for login, save, delete, and validation events.</li><li>Material Cards: Clean visual hierarchy with subtle shadows and rounded corners.</li></ul></div><div class="slide-card"><div class="slide-title">Slide 9: Summary & Future Scope</div><ul><li>Accomplishment: 100% compliance with all 6 required features.</li><li>Future Improvements: Cloud sync with Firebase, local push notification alarms, chart analytics.</li></ul></div>
+    </div>
+</body>
+</html>
